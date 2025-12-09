@@ -1,0 +1,28 @@
+Estou usando o postman para construir o meu formulário com campos. Queria saber o comando que permite o usuário informar a sua data de nascimento, existe algum?
+
+Agent Session:
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+No Postman, para enviar a data de nascimento em um formulário (método POST), você pode adicionar um campo chamado data_nascimento ou separar em dia, mes e ano nos parâmetros do body.
+
+Exemplo usando x-www-form-urlencoded:
+
+Key: nome, Value: João
+Key: senha, Value: 1234
+Key: email, Value: joao@email.com
+Key: dia, Value: 10
+Key: mes, Value: 9
+Key: ano, Value: 1990
+
+No seu código Flask, você pode acessar assim:
+
+
+dia = request.form.get('dia')
+mes = request.form.get('mes')
+ano = request.form.get('ano')
+
+Não existe um comando especial, basta criar os campos no Postman e enviar normalmente.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
